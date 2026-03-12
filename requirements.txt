@@ -1,0 +1,29 @@
+# Core
+python-dotenv>=1.0.0
+
+# LLM (OpenRouter — free models, no billing, works in Uzbekistan)
+openai>=1.0.0
+
+# STT (local Whisper — no API key, no internet needed)
+faster-whisper>=1.0.0
+
+# TTS (gTTS — free, no account needed)
+gtts>=2.5.0
+
+# Audio playback
+playsound==1.2.2
+
+# Audio recording
+sounddevice>=0.4.6
+soundfile>=0.12.1
+
+# Camera / Emotion tracking
+opencv-python>=4.8.0
+numpy>=1.24.0
+hsemotion-onnx>=0.3.0
+
+# Gaze tracking
+mediapipe==0.10.30
+
+# pyttsx3 offline TTS fallback
+pyttsx3>=2.90
